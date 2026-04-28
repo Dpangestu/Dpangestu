@@ -1,0 +1,72 @@
+
+# Dependencies
+
+node_modules/
+.pnp/
+.pnp.js
+
+# Production / Build
+
+build/
+dist/
+out/
+
+# Logs
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor / IDE
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing
+
+coverage/
+
+# Cache
+
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+
+# Misc
+
+*.tgz
+*.gz
+*.zip
+
+# TypeScript
+
+*.tsbuildinfo
+
+# Optional (jika pakai Firebase / Vercel / Netlify)
+
+.firebase/
+.vercel/
+.netlify/
