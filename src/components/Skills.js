@@ -22,12 +22,12 @@ const Skills = () => {
               <div className="dodo_progress">
                 <div
                   className="skillsInner___ progress_inner"
-                  data-value={95}
+                  data-value={90}
                   data-color="#142eb5"
                 >
                   <span>
-                    <span className="label">Laravel</span>
-                    <span className="number">95%</span>
+                    <span className="label">Golang</span>
+                    <span className="number">90%</span>
                   </span>
                   <div className="background">
                     <div className="bar">
@@ -37,11 +37,60 @@ const Skills = () => {
                 </div>
                 <div
                   className="skillsInner___ progress_inner"
-                  data-value={75}
+                  data-value={85}
                   data-color="#142eb5"
                 >
                   <span>
-                    <span className="label">MySQL</span>
+                    <span className="label">Python</span>
+                    <span className="number">85%</span>
+                  </span>
+                  <div className="background">
+                    <div className="bar">
+                      <div className="bar_in" />
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="skillsInner___ progress_inner"
+                  data-value={90}
+                  data-color="#142eb5"
+                >
+                  <span>
+                    <span className="label">MySQL / PostgreSQL</span>
+                    <span className="number">90%</span>
+                  </span>
+                  <div className="background">
+                    <div className="bar">
+                      <div className="bar_in" />
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="skillsInner___ progress_inner"
+                  data-value={85}
+                  data-color="#142eb5"
+                >
+                  <span>
+                    <span className="label">System Design</span>
+                    <span className="number">85%</span>
+                  </span>
+                  <div className="background">
+                    <div className="bar">
+                      <div className="bar_in" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="right">
+              <div className="dodo_progress">
+                <div
+                  className="skillsInner___ progress_inner"
+                  data-value={80}
+                  data-color="#142eb5"
+                >
+                  <span>
+                    <span className="label">Mobile / FLutter</span>
                     <span className="number">80%</span>
                   </span>
                   <div className="background">
@@ -56,7 +105,7 @@ const Skills = () => {
                   data-color="#142eb5"
                 >
                   <span>
-                    <span className="label">UI/UX</span>
+                    <span className="label">Laravel / PHP</span>
                     <span className="number">90%</span>
                   </span>
                   <div className="background">
@@ -65,17 +114,13 @@ const Skills = () => {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-            <div className="right">
-              <div className="dodo_progress">
                 <div
                   className="skillsInner___ progress_inner"
-                  data-value={70}
+                  data-value={75}
                   data-color="#142eb5"
                 >
                   <span>
-                    <span className="label">FLutter</span>
+                    <span className="label">JavaScript / React</span>
                     <span className="number">75%</span>
                   </span>
                   <div className="background">
@@ -90,23 +135,8 @@ const Skills = () => {
                   data-color="#142eb5"
                 >
                   <span>
-                    <span className="label">PHP</span>
-                    <span className="number">90%</span>
-                  </span>
-                  <div className="background">
-                    <div className="bar">
-                      <div className="bar_in" />
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="skillsInner___ progress_inner"
-                  data-value={60}
-                  data-color="#142eb5"
-                >
-                  <span>
-                    <span className="label">JavaScript</span>
-                    <span className="number">70%</span>
+                    <span className="label">DevOps</span>
+                    <span className="number">80%</span>
                   </span>
                   <div className="background">
                     <div className="bar">
