@@ -17,7 +17,7 @@ const Home = () => {
     <div className="devman_tm_section" id="home">
       <div className="devman_tm_hero">
         <div className="background">
-          <div className="image" data-img-url="img/hero/1.jpg" />
+          <div className="image" data-img-url="img/hero/1.png" />
         </div>
         <div className="container">
           <div className="content">
