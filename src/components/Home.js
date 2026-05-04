@@ -7,7 +7,7 @@ const homeData = {
   designation: "Full Stack Developer",
   address: "Cirebon",
   img: "img/hero/2.jpg",
-  bio: "I possess skills in software development and information technology, critical thinking, and am adaptable to my environment, always eager to learn new things. Additionally, I have graphic design, photography, and video graphics abilities.",
+  bio: "I specialize in building scalable and high-availability systems with a strong focus on backend engineering. Experienced in designing REST APIs, microservices architecture, and optimizing system performance using modern technologies like Golang, Docker, and Kubernetes. I am passionate about delivering reliable, secure, and efficient solutions that solve real-world problems.",
   numberOfProject: 15,
   numberofyear: 2,
 };
