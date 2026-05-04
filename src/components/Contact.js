@@ -123,7 +123,7 @@ const Contact = () => {
                       </div>
                       <div className="short">
                         <h3>Address</h3>
-                        <span>20, Somewhere in world</span>
+                        <span>Bojong Wetan, Jamblang, Cirebon, West Java, Indonesia, Pos Code 45156</span>
                       </div>
                     </div>
                   </li>
@@ -135,7 +135,7 @@ const Contact = () => {
                       <div className="short">
                         <h3>Email</h3>
                         <span>
-                          <a href="#">hello@devman.com</a>
+                          <a href="#">pangestudimas719@gmail.com</a>
                         </span>
                       </div>
                     </div>
@@ -147,7 +147,7 @@ const Contact = () => {
                       </div>
                       <div className="short">
                         <h3>Phone</h3>
-                        <span>+123 456 7890</span>
+                        <span>+62 81321403781</span>
                       </div>
                     </div>
                   </li>

@@ -4,7 +4,7 @@ const aboutData = {
   designation: "Full Stack Developer",
   title: "I Develop Applications that Help People",
   text: [
-    "I graduated from the Informatics Engineering program at Muhammadiyah University of Cirebon and currently work as a Full Stack Developer at PD BPR Kabupaten Cirebon. I am responsible for developing 'Nova by BKC', a super-branch application built with Flutter and Laravel that helps Account Officers and relevant officials streamline branch operations such as loan collection, cash deposits, credit management, and debtor surveys. Additionally, I have developed a web-based KPI and HRIS system with Laravel, and implemented an automated WhatsApp notification system for savings and credit transactions."
+    "Full Stack & Backend Engineer with experience building high-availability, secure, and mission-critical systems. Proven expertise in designing scalable architectures, developing robust REST APIs, and managing infrastructure with strong emphasis on system reliability, fault tolerance, and performance optimization. Hands-on experience across the full development lifecycle, including backend engineering (Golang, Python), frontend development, data analysis, and DevOps. Adept at working in environments requiring zero-downtime, strict security standards, and high system precision."
   ],
   skillIcons: [
     { name: "joomla", icon: "/img/svg/react.svg" },

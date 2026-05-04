@@ -2,24 +2,24 @@ import { Fragment, useEffect, useRef, useState } from "react";
 
 const accordionData = [
   {
-    title: "Work Strategy",
+    title: "Planning & Strategy",
     details:
-      "Ut enim ad minim veniam, quis nostrud exercitation utur adipisicing elit, sed do eiusmod einisha chor amay vebona sukher mohona kobita tumi sopono carini hoye.",
+      "I start by understanding the problem, defining clear goals, and planning the best approach to deliver efficient and scalable solutions.",
   },
   {
-    title: "The Process of Our Work",
+    title: "Design & User Experience",
     details:
-      "Ut enim ad minim veniam, quis nostrud exercitation utur adipisicing elit, sed do eiusmod einisha chor amay vebona sukher mohona kobita tumi sopono carini hoye.",
+      "I focus on clean and modern UI with great user experience, ensuring every interaction feels intuitive and engaging.",
   },
   {
-    title: "Core Value of Development",
+    title: "Development",
     details:
-      "Ut enim ad minim veniam, quis nostrud exercitation utur adipisicing elit, sed do eiusmod einisha chor amay vebona sukher mohona kobita tumi sopono carini hoye.",
+      "Using modern technologies like React, I build fast, responsive, and maintainable applications.",
   },
   {
-    title: "Desire to Work Hard",
+    title: "Testing & Improvement",
     details:
-      "Ut enim ad minim veniam, quis nostrud exercitation utur adipisicing elit, sed do eiusmod einisha chor amay vebona sukher mohona kobita tumi sopono carini hoye.",
+      "I continuously test and improve the product to ensure performance, usability, and long-term stability.",
   },
 ];
 

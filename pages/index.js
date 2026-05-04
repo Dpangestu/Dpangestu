@@ -36,10 +36,10 @@ const Index = () => {
       <Portfolio />
       <Skills />
       <Service />
-      {/* <Process /> */}
+      <Process />
       {/* <Testimonials /> */}
       {/* <Partners /> */}
-      {/* <Contact /> */}
+      <Contact />
       {/* <Blog /> */}
       <Copyright />
       <Mouse />

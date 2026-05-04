@@ -8,11 +8,11 @@ const Process = () => {
           <div className="process_inner">
             <div className="left">
               <div className="devman_tm_main_title" data-text-align="left">
-                <span>Working to make difference</span>
-                <h3>Real Passion to Create Amazing Things</h3>
+                <span>How I Work</span>
+                <h3>I Build Digital Experiences That Matter</h3>
                 <p>
-                  Dliquip ex ea commo do conse namber onequa ute irure dolor in
-                  reprehen derit in voluptate
+                  I focus on creating clean, user-friendly, and scalable solutions.
+                  From idea to execution, every step is crafted with purpose.
                 </p>
               </div>
             </div>
@@ -27,4 +27,5 @@ const Process = () => {
     </div>
   );
 };
+
 export default Process;
